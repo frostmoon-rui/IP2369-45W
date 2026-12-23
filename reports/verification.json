@@ -1,0 +1,35 @@
+{
+  "components": 65,
+  "nets": 56,
+  "pin_changes_from_rev11": [
+    "SW2.1 /BAT to /KEY_3V3"
+  ],
+  "old_part_changes": [
+    "R34 47k to 3.6k"
+  ],
+  "added": [
+    "U2",
+    "C27",
+    "C28"
+  ],
+  "board_mm": [
+    38.8,
+    24.5
+  ],
+  "area_mm2": 950.6,
+  "area_reduction_pct": 19.98,
+  "nominal_assembly_xy_mm": [
+    39.84,
+    24.5
+  ],
+  "model_pair_count": 1596,
+  "min_model_xy_bbox_spacing_mm": 0.25,
+  "en_pressed_nominal": 2.4265,
+  "en_test_sensitivity_minus_10pct_plus_1pct_Rtop": 2.1722,
+  "en_test_sensitivity_plus_10pct_minus_1pct_Rtop": 2.6832,
+  "top": 57,
+  "basic_catalog": 17,
+  "extended_catalog": 10,
+  "bench_test": false,
+  "order_dfm": false
+}

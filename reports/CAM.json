@@ -1,0 +1,35 @@
+{
+  "gerber_layers": 12,
+  "PTH_slots": 4,
+  "PTH_via_diameter_mm": 0.3,
+  "vias": 150,
+  "NPTH": 26,
+  "frame": [
+    74,
+    74
+  ],
+  "unit": [
+    38.8,
+    24.5
+  ],
+  "origin_shift": [
+    17.6,
+    24.75
+  ],
+  "GND_EP_vias": 15,
+  "GND_plane_regions": {
+    "g1": 1,
+    "g4": 1,
+    "gbl": 1
+  },
+  "B.Mask_window_mm": [
+    5.65,
+    3.15
+  ],
+  "top_paste_apertures": 230,
+  "U1_EP_windows": 15,
+  "Q1_EP_windows": 4,
+  "BOM_rows": 27,
+  "top_placements": 57,
+  "bottom_placements": 0
+}

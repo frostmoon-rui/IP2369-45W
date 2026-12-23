@@ -1,0 +1,28 @@
+﻿Designator,LCSC Part #,Manufacturer Part,Class (JLCPCB),Per PCBA,2 PCBA excl. wastage,Catalog URL
+C1,C1623,CL10B474KA8NNNC,Basic,1,2,https://jlcpcb.com/partdetail/C1623
+"C2,C12,C13,C27",C15849,CL10A105KB8NNNC,Basic,4,8,https://jlcpcb.com/partdetail/C15849
+"C3,C16,C17,C22",C14663,CC0603KRX7R9BB104,Basic,4,8,https://jlcpcb.com/partdetail/C14663
+"C4,C5,C6,C7,C8,C9,C10,C11,C14",C13585,CL31A106KBHNNNE,Basic,9,18,https://jlcpcb.com/partdetail/C13585
+"C25,C26,C28",C23630,CL10A225KO8NNNC,Basic,3,6,https://jlcpcb.com/partdetail/C23630
+"D1,D2,D3,D4",C2290,KT-0603W,Basic,4,8,https://jlcpcb.com/partdetail/C2290
+D5,C440290,SMBJ24CA,Extended,1,2,https://jlcpcb.com/partdetail/C440290
+J1,C165948,TYPE-C-31-M-12,Extended,1,2,https://jlcpcb.com/partdetail/C165948
+J2,C3029359,WAFER-MX1.25-2PWB,Extended,1,2,https://jlcpcb.com/partdetail/C3029359
+L1,C2847561,MDA1050-4R7M,Extended,1,2,https://jlcpcb.com/partdetail/C2847561
+Q1,C2758221,ASDM30N55E-R,Extended,1,2,https://jlcpcb.com/partdetail/C2758221
+R1,C23197,0603WAF510JT5E,Basic,1,2,https://jlcpcb.com/partdetail/C23197
+"R2,R4",C316225,RLM12FTCMR005,Extended,2,4,https://jlcpcb.com/partdetail/C316225
+R3,C22859,0603WAF100JT5E,Basic,1,2,https://jlcpcb.com/partdetail/C22859
+R6,C23192,0603WAF5103T5E,Basic,1,2,https://jlcpcb.com/partdetail/C23192
+"R10,R25,R35",C25804,0603WAF1002T5E,Basic,3,6,https://jlcpcb.com/partdetail/C25804
+"R11,R12,R13",C22775,0603WAF1000T5E,Basic,3,6,https://jlcpcb.com/partdetail/C22775
+"R16,R21,R34",C22980,0603WAF3601T5E,Basic,3,6,https://jlcpcb.com/partdetail/C22980
+R17,C4260,0603WAF6201T5E,Basic,1,2,https://jlcpcb.com/partdetail/C4260
+"R18,R22",C23260,0603WAF9101T5E,Basic,2,4,https://jlcpcb.com/partdetail/C23260
+R19,C22797,0603WAF1302T5E,Basic,1,2,https://jlcpcb.com/partdetail/C22797
+"R20,R23,R24",C25810,0603WAF1802T5E,Basic,3,6,https://jlcpcb.com/partdetail/C25810
+"R32,R33",C4190,0603WAF2201T5E,Basic,2,4,https://jlcpcb.com/partdetail/C4190
+SW1,C6386921,1.27-8P TPPT,Extended,1,2,https://jlcpcb.com/partdetail/C6386921
+SW2,C49234124,HX 3x4x2-2P-1.6N TACTILE SWITCH,Extended,1,2,https://jlcpcb.com/partdetail/C49234124
+U1,C9900094066,IP2369,Extended,1,2,https://jlcpcb.com/partdetail/C9900094066
+U2,C32353919,TPS7B92033DBVR,Extended,1,2,https://jlcpcb.com/partdetail/C32353919

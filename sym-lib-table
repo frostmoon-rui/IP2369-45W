@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ip2369_parts")(type "KiCad")(uri "${KIPRJMOD}/libs/ip2369_parts.kicad_sym")(options "")(descr "IP2369 45W charger local symbols"))
+  (lib (name "power")(type "KiCad")(uri "${KIPRJMOD}/libs/power.kicad_sym")(options "")(descr "Embedded GND and PWR_FLAG"))
+)
