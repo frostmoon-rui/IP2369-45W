@@ -9,5 +9,3 @@ Rev 1.3 fits 57 top-side placements on a 38.80 × 24.50 mm six-layer PCB. Open [
 Compare the [BOM](production/JLCPCB_BOM.csv) and [placements](production/JLCPCB_CPL.csv) with the [assembly view](renders/Assembly_top.png) before using the [Gerbers](production/gerbers.zip). Confirm U1 availability, J1 anchor soldering and via filling with the fabricator.
 
 The archived [DRC](drc_report.json) reports zero violations and zero unconnected items. Check ignored rules in both reports. 45 W is the configured ceiling. Sustained output, thermal performance and protection behavior still require bench testing.
-
-Maintained by CacheTide.
