@@ -1,14 +1,14 @@
 (kicad_sch
   (version 20231120)
   (generator "ip2369_gen")
-  (generator_version "1.3")
+  (generator_version "1.4")
   (uuid "4d9309ce-b4b0-4489-ae8d-d9b38921fc0f")
   (paper "A2")
   (title_block
     (title "IP2369   /   45 W USB-C PD")
-    (date "2026-12-23")
-    (rev "V1.3")
-    (company "Antigravity Hardware Design")
+    (date "2026-12-24")
+    (rev "V1.4")
+    (company "")
     (comment 1 "6L   /   TOP SMT   /   38.8 x 24.5 mm")
     (comment 2 "2S-6S   /   SW1 one per group   /   45 W setting")
   )

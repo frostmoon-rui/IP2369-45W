@@ -1,0 +1,40 @@
+{
+  "copper_layers": 6,
+  "pads": 226,
+  "logical_nets": 56,
+  "physical_networks": 55,
+  "expected_tie": "JP1 /NTC + Net-(JP1-A)",
+  "unexpected_shorts": 0,
+  "opens": 0,
+  "floating_copper": 0,
+  "plated_vias": 150,
+  "J1_PTH": 4,
+  "J1_NPTH": 2,
+  "min_via_to_J1_slot_mm": 0.97572,
+  "min_via_to_J1_NPTH_mm": 1.11218,
+  "min_via_to_rail_NPTH_mm": 0.79088,
+  "min_via_via_mm": 0.34,
+  "stencil_windows": 230,
+  "pasted_parts": 57,
+  "min_stencil_web_mm": 0.0,
+  "u1_ground_ep_paste_pct": 66.44,
+  "paste_overlaps": 4,
+  "paste_overlap_mm2": 0.5265,
+  "u1_ep_pct": {
+    "61": 100.0,
+    "62": 100.0,
+    "63": 100.0,
+    "64": 100.0,
+    "65": 66.44
+  },
+  "u1_ep_windows": {
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "64": 1,
+    "65": 15
+  },
+  "q1_drain_group_pct": 72.97,
+  "q1_web_mm": 0.0,
+  "min_top_mask_different_openings_mm": 0.116
+}

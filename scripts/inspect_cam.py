@@ -28,7 +28,7 @@ assert sum(13.3<=o.x<=18.9 and 14.05<=o.y<=17.15 for o in vi)==15
 paste=[tuple(tuple(round(x,5) for x in p) for p in o.bounding_box()) for o in layers['gtp'].objects]
 assert sum(x>13.25 and y>13.85 and u<18.95 and v<17.35 for (x,y),(u,v) in paste)==15
 assert sum(x>9.03 and y>20.77 and u<10.91 and v<23.57 for (x,y),(u,v) in paste)==4
-assert len(paste)==230
+assert len(paste)==234
 pos=list(csv.DictReader((prod/'JLCPCB_CPL.csv').open()))
 bom=list(csv.DictReader((prod/'JLCPCB_BOM.csv').open()))
 for p in pos:

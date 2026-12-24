@@ -44,7 +44,7 @@ def make_frame(proj,pcb,oldedge):
         for face in ['F','B']:
             for layer,r in [('Cu',.45),('Mask',.95)]:
                 items.append(f'(gr_circle (center {coord((x,y))}) (end {coord((x+r,y))}) (stroke (width .1) (type solid)) (fill solid) (layer "{face}.{layer}"))')
-    for txt,y,h in [('IP2369    /    45 W    /    R1.3',-14,1.8),('6 L     +     TOP ASSEMBLY     +     1 UP',-9,1),('38.8 x 24.5 mm     /     REMOVE FRAME AFTER SMT',37,1.05),('SOLDER J1 SHIELD TABS    /    KEEP THERMAL PAD FLAT',41,0.85)]:
+    for txt,y,h in [('IP2369    /    45 W    /    R1.4',-14,1.8),('6 L     +     TOP ASSEMBLY     +     1 UP',-9,1),('38.8 x 24.5 mm     /     REMOVE FRAME AFTER SMT',37,1.05),('SOLDER J1 SHIELD TABS    /    KEEP THERMAL PAD FLAT',41,0.85)]:
         items.append(f'(gr_text "{txt}" (at 19.4 {y}) (layer "F.SilkS") (effects (font (size {h} {h}) (thickness {h*.17:.3f}))))')
     assert oldedge in pcb
     pcb=pcb.replace(oldedge,'\n'.join(items)).replace('(aux_axis_origin 0 24.5)','(aux_axis_origin -17.6 49.25)')
