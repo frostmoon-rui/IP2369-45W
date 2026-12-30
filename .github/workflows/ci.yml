@@ -1,0 +1,26 @@
+name: Release integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-integrity-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  offline-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify committed hardware files against the manifest
+        run: sha256sum --check --strict --quiet reports/SHA256SUMS.txt
+      - name: Run read-only release checks with the standard library
+        run: python -m unittest discover -s tests -q
